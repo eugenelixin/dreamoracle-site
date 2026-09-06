@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://eugenelixin.github.io/dreamoracle-site/sitemap.xml
